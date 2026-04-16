@@ -1,0 +1,7 @@
+E:\WEB TECHNOLOGY\DOTNET\Practical\DOTNET_lec03\Generics_Lambda_expressions\bin\Release\Generics_Lambda_expressions.exe.config
+E:\WEB TECHNOLOGY\DOTNET\Practical\DOTNET_lec03\Generics_Lambda_expressions\bin\Release\Generics_Lambda_expressions.exe
+E:\WEB TECHNOLOGY\DOTNET\Practical\DOTNET_lec03\Generics_Lambda_expressions\bin\Release\Generics_Lambda_expressions.pdb
+E:\WEB TECHNOLOGY\DOTNET\Practical\DOTNET_lec03\Generics_Lambda_expressions\obj\Release\Generics_Lambda_expressions.csproj.AssemblyReference.cache
+E:\WEB TECHNOLOGY\DOTNET\Practical\DOTNET_lec03\Generics_Lambda_expressions\obj\Release\Generics_Lambda_expressions.csproj.CoreCompileInputs.cache
+E:\WEB TECHNOLOGY\DOTNET\Practical\DOTNET_lec03\Generics_Lambda_expressions\obj\Release\Generics_Lambda_expressions.exe
+E:\WEB TECHNOLOGY\DOTNET\Practical\DOTNET_lec03\Generics_Lambda_expressions\obj\Release\Generics_Lambda_expressions.pdb

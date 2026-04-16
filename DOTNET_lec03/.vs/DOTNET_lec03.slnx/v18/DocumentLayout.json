@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\WEB TECHNOLOGY\\DOTNET\\Practical\\DOTNET_lec03\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CEA063CE-530C-4D44-8895-92F9D7A883B9}|Deligate.cs\\Deligate.cs.csproj|E:\\WEB TECHNOLOGY\\DOTNET\\Practical\\DOTNET_lec03\\deligate.cs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CEA063CE-530C-4D44-8895-92F9D7A883B9}|Deligate.cs\\Deligate.cs.csproj|solutionrelative:deligate.cs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A86D3931-FA33-44C5-BDC2-ABC7146AC3FB}|Generics_Lambda_expressions\\Generics_Lambda_expressions.csproj|E:\\WEB TECHNOLOGY\\DOTNET\\Practical\\DOTNET_lec03\\generics_lambda_expressions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A86D3931-FA33-44C5-BDC2-ABC7146AC3FB}|Generics_Lambda_expressions\\Generics_Lambda_expressions.csproj|solutionrelative:generics_lambda_expressions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{584EB795-980E-411C-92A0-8EB500E76F18}|Async_Await\\Async_Await.csproj|e:\\web technology\\dotnet\\practical\\dotnet_lec03\\async_await\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{584EB795-980E-411C-92A0-8EB500E76F18}|Async_Await\\Async_Await.csproj|solutionrelative:async_await\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8D1F46A-18CE-4418-97FD-3B6784C60D5E}|DOTNET_lec03\\DOTNET_lec03.csproj|E:\\WEB TECHNOLOGY\\DOTNET\\Practical\\DOTNET_lec03\\dotnet_lec03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8D1F46A-18CE-4418-97FD-3B6784C60D5E}|DOTNET_lec03\\DOTNET_lec03.csproj|solutionrelative:dotnet_lec03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\WEB TECHNOLOGY\\DOTNET\\Practical\\DOTNET_lec03\\Async_Await\\Program.cs",
+              "RelativeDocumentMoniker": "Async_Await\\Program.cs",
+              "ToolTip": "E:\\WEB TECHNOLOGY\\DOTNET\\Practical\\DOTNET_lec03\\Async_Await\\Program.cs",
+              "RelativeToolTip": "Async_Await\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T06:08:02.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\WEB TECHNOLOGY\\DOTNET\\Practical\\DOTNET_lec03\\Generics_Lambda_expressions\\Program.cs",
+              "RelativeDocumentMoniker": "Generics_Lambda_expressions\\Program.cs",
+              "ToolTip": "E:\\WEB TECHNOLOGY\\DOTNET\\Practical\\DOTNET_lec03\\Generics_Lambda_expressions\\Program.cs",
+              "RelativeToolTip": "Generics_Lambda_expressions\\Program.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwCYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T05:22:49.566Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\WEB TECHNOLOGY\\DOTNET\\Practical\\DOTNET_lec03\\Deligate.cs\\Program.cs",
+              "RelativeDocumentMoniker": "Deligate.cs\\Program.cs",
+              "ToolTip": "E:\\WEB TECHNOLOGY\\DOTNET\\Practical\\DOTNET_lec03\\Deligate.cs\\Program.cs",
+              "RelativeToolTip": "Deligate.cs\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T05:33:48.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\WEB TECHNOLOGY\\DOTNET\\Practical\\DOTNET_lec03\\DOTNET_lec03\\Program.cs",
+              "RelativeDocumentMoniker": "DOTNET_lec03\\Program.cs",
+              "ToolTip": "E:\\WEB TECHNOLOGY\\DOTNET\\Practical\\DOTNET_lec03\\DOTNET_lec03\\Program.cs",
+              "RelativeToolTip": "DOTNET_lec03\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T05:33:06.525Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

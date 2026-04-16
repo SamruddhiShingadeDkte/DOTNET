@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Async_Await/Async_Await.csproj" Id="584eb795-980e-411c-92a0-8eb500e76f18" />
+  <Project Path="Deligate.cs/Deligate.cs.csproj" Id="cea063ce-530c-4d44-8895-92f9d7a883b9" />
+  <Project Path="DOTNET_lec03/DOTNET_lec03.csproj" Id="c8d1f46a-18ce-4418-97fd-3b6784c60d5e" />
+  <Project Path="Generics_Lambda_expressions/Generics_Lambda_expressions.csproj" Id="a86d3931-fa33-44c5-bdc2-abc7146ac3fb" />
+</Solution>

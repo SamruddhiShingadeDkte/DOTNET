@@ -1,0 +1,7 @@
+E:\WEB TECHNOLOGY\DOTNET\Practical\DOTNET_lec03\DOTNET_lec03\bin\Debug\DOTNET_lec03.exe.config
+E:\WEB TECHNOLOGY\DOTNET\Practical\DOTNET_lec03\DOTNET_lec03\bin\Debug\DOTNET_lec03.exe
+E:\WEB TECHNOLOGY\DOTNET\Practical\DOTNET_lec03\DOTNET_lec03\bin\Debug\DOTNET_lec03.pdb
+E:\WEB TECHNOLOGY\DOTNET\Practical\DOTNET_lec03\DOTNET_lec03\obj\Debug\DOTNET_lec03.csproj.AssemblyReference.cache
+E:\WEB TECHNOLOGY\DOTNET\Practical\DOTNET_lec03\DOTNET_lec03\obj\Debug\DOTNET_lec03.csproj.CoreCompileInputs.cache
+E:\WEB TECHNOLOGY\DOTNET\Practical\DOTNET_lec03\DOTNET_lec03\obj\Debug\DOTNET_lec03.exe
+E:\WEB TECHNOLOGY\DOTNET\Practical\DOTNET_lec03\DOTNET_lec03\obj\Debug\DOTNET_lec03.pdb
